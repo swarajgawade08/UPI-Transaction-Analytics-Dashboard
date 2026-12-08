@@ -170,14 +170,4 @@ DIVIDE(
 3. Refresh data — all visuals and DAX measures auto-populate
 4. Use bookmarks on Page 1 to toggle views
 
----
 
-##  Author
-
-**Atharva Mohite**  
-B.Tech Student — DY Patil University (RAIT), Expected 2027  
-Specialisation: Machine Learning · Data Science · NLP  
-GATE 2026 Qualified — Data Science & AI (AIR 7007)
-
-
----
